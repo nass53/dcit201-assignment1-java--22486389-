@@ -65,4 +65,37 @@ public boolean transfer(MoMoWallet to, double amount, String pin) {
     to.deposit(amount);
     return true;
 }
+public boolean changePin(String oldPin, String newPin) {
+    if (oldPin == null || !oldPin.equals(this.pin)) {
+        return false;
+    }
+    if (newPin == null || !newPin.matches("[0-9]{4}")) {
+        return false;
+    }
+    this.pin = newPin;
+    return true;
+}
+public String getOwnerName() {
+    return ownerName;}
+
+    public String getPhoneNumber() {
+        return phoneNumber;
+    }
+    public double getBalance() {
+        return balance;
+    }
+    public int getTransactionCount() {
+        return transactionCount;
+    }
+public String getMaskedPhone() {
+    return phoneNumber.substring(0, 3) + "****" + phoneNumber.substring(7);
+}
+
+@Override
+public String toString() {
+    return ownerName + " (" + getMaskedPhone() + "): GHS "
+            + String.format(java.util.Locale.US, "%.2f", balance);
+}
+
+
 }
