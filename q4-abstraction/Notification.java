@@ -38,7 +38,7 @@ public abstract class Notification {
         preview = preview.substring(0, 30) + "...";
     }
 
-    return getChannel() + " to " + getRecipient() + ": " + preview + " (Cost: GHS" + String.format("%.2f", getCost()) + ")";
+    return getChannel() + " to " + getRecipient() + ": " + preview + " (Cost: GHS " + String.format("%.2f", getCost()) + ")";
    
 }
 }
