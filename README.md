@@ -96,3 +96,5 @@ Total Notification Cost: GHS 0.15
     *Error Explanation: This error occurred because I tried to create an object directly from the Notification class. However, Notification is an abstract class, which means it cannot be used to create objects directly.
 
     *Notification is an abstract class because it specifies the properties of objects which can be inherited but Schedulable is an interface because it defines the actions of a paticular object.
+
+AI Declaration: I used Claude Code to explain certain concepts as well as understanding and fixing bugs in my code.
