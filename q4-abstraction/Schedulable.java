@@ -6,6 +6,6 @@
 
 
     public interface Schedulable {
-        String print(String dateTime);
+        String schedule(String dateTime);
     }
 
