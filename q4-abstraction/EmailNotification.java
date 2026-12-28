@@ -1,3 +1,11 @@
+/*
+ * Name: Anass Abdallah
+ * Student ID: 22486389
+ * Question: 4
+ */
+
+
+
 public class EmailNotification extends Notification implements Schedulable {
     public EmailNotification(String recipient, String message) {
         super(recipient, message);
@@ -20,7 +28,7 @@ public class EmailNotification extends Notification implements Schedulable {
 public double getCost() {
         return 0.0; 
     }
-    
+
     @Override
     public String schedule(String dateTime) {
         return "Email Notification to " + getRecipient() + " scheduled for " + dateTime + ": " + getMessage();
